@@ -1,0 +1,6 @@
+{
+  "name": "Moya Lakomka",
+  "description": "Moya Lakomka - Confectionery and Coffee Shop website in Igrim",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

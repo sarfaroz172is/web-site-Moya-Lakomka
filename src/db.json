@@ -1,0 +1,483 @@
+{
+  "categories": [
+    {
+      "id": "cat_1",
+      "name": "Торты",
+      "slug": "torty",
+      "imageUrl": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&auto=format&fit=crop&q=60",
+      "sortOrder": 1
+    },
+    {
+      "id": "cat_2",
+      "name": "Пирожные",
+      "slug": "pirozhnye",
+      "imageUrl": "https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&auto=format&fit=crop&q=60",
+      "sortOrder": 2
+    },
+    {
+      "id": "cat_3",
+      "name": "Десерты",
+      "slug": "deserty",
+      "imageUrl": "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=600&auto=format&fit=crop&q=60",
+      "sortOrder": 3
+    },
+    {
+      "id": "cat_4",
+      "name": "Кофе",
+      "slug": "kofe",
+      "imageUrl": "https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600&auto=format&fit=crop&q=60",
+      "sortOrder": 4
+    },
+    {
+      "id": "cat_5",
+      "name": "Выпечка",
+      "slug": "vypechka",
+      "imageUrl": "https://images.unsplash.com/photo-1608686207856-001b95cf60ca?w=600&auto=format&fit=crop&q=60",
+      "sortOrder": 5
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_1",
+      "categoryId": "cat_1",
+      "name": "Торт «Черный лес»",
+      "description": "Шоколадный бисквит, пропитанный вишневым ликером, с сочной вишней и нежным сливочным кремом, украшенный шоколадной стружкой.",
+      "ingredients": "Пшеничная мука, сахар, яйца, масло сливочное, какао-порошок, вишня свежемороженая, сливки 33%, вишневый сироп, бельгийский шоколад.",
+      "weightText": "1 кг",
+      "price": 1800,
+      "imageUrl": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": false,
+      "isHit": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "prod_2",
+      "categoryId": "cat_1",
+      "name": "Торт «Наполеон» домашний",
+      "description": "Тонкие, хрустящие коржи из домашнего слоеного теста, обильно прослоенные нежнейшим заварным кремом с натуральной ванилью.",
+      "ingredients": "Пшеничная мука высшего сорта, масло сливочное 82.5%, молоко цельное, сахар-песок, фермерские яйца, стручки натуральной ванили.",
+      "weightText": "1 кг",
+      "price": 1600,
+      "imageUrl": "https://images.unsplash.com/photo-1612201142855-7873bc1661b4?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": false,
+      "isHit": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "prod_3",
+      "categoryId": "cat_1",
+      "name": "Торт «Медовик» со сметанным кремом",
+      "description": "Традиционные медовые коржи, пропитанные легким и бархатистым сметанным кремом. Настоящий уютный вкус детства.",
+      "ingredients": "Настоящий алтайский мед, сливочное масло, сахар, яйца, сода питьевая, мука пшеничная, сметана жирностью 25%.",
+      "weightText": "1 кг",
+      "price": 1500,
+      "imageUrl": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": false,
+      "isHit": false,
+      "sortOrder": 3
+    },
+    {
+      "id": "prod_4",
+      "categoryId": "cat_2",
+      "name": "Эклеры с заварным кремом",
+      "description": "Классический эклер из воздушного заварного теста с начинкой из легких взбитых сливок, покрытый заварным кремом.",
+      "ingredients": "Мука пшеничная, вода, сливочное масло, соль, свежие куриные яйца, сливки натуральные 33%, сахарная пудра.",
+      "weightText": "1 шт.",
+      "price": 120,
+      "imageUrl": "https://images.unsplash.com/photo-1622896784083-cc051313dbab?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": true,
+      "isHit": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "prod_5",
+      "categoryId": "cat_2",
+      "name": "Набор макаронс «Ассорти»",
+      "description": "Тонкие миндальные крышечки с начинкой из французского ассорти нежного ганаша.",
+      "ingredients": "Миндальная мука тонкого помола, сахарная пудра, белок яичный, белый бельгийский шоколад, сливки, ягоды свежей клубники, фисташка.",
+      "weightText": "5 шт.",
+      "price": 450,
+      "imageUrl": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": false,
+      "isHit": false,
+      "sortOrder": 5
+    },
+    {
+      "id": "prod_6",
+      "categoryId": "cat_3",
+      "name": "Чизкейк Нью-Йорк с ягодами",
+      "description": "Классический запеченный чизкейк со свежими ягодами на подложке из хрустящего песочного печенья.",
+      "ingredients": "Песочное печенье, сливочное масло, оригинальный сливочный сыр Cremette, сахарный песок, сливки, ягоды свежие, лимон.",
+      "weightText": "порция 150г",
+      "price": 250,
+      "imageUrl": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": false,
+      "isHit": true,
+      "sortOrder": 6
+    },
+    {
+      "id": "prod_7",
+      "categoryId": "cat_4",
+      "name": "Фирменный капучино",
+      "description": "Классический кофейный напиток на основе эспрессо и нежной молочной пены плотной текстуры.",
+      "ingredients": "Свежеобжаренное кофейное зерно (80% Арабика, 20% Робуста), молоко пастеризованное коровье 3.2% жирности.",
+      "weightText": "300 мл",
+      "price": 180,
+      "imageUrl": "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": false,
+      "isHit": false,
+      "sortOrder": 7
+    },
+    {
+      "id": "prod_8",
+      "categoryId": "cat_4",
+      "name": "Латте карамельный",
+      "description": "Мягкий кофейный напиток с добавлением натурального карамельного сиропа собственного приготовления.",
+      "ingredients": "Эспрессо, пастеризованное молоко, домашний карамельный сироп (сахар, сливки, масло сливочное, морская соль).",
+      "weightText": "350 мл",
+      "price": 210,
+      "imageUrl": "https://images.unsplash.com/photo-1598908314732-07113901949e?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": false,
+      "isHit": true,
+      "sortOrder": 8
+    },
+    {
+      "id": "prod_9",
+      "categoryId": "cat_5",
+      "name": "Синнабон с корицей",
+      "description": "Аппетитная булочка из сдобного дрожжевого теста со сливочным сыром и благородной корицей сорта маккара.",
+      "ingredients": "Мука высшего сорта, сливочное масло, молоко, тростниковый сахар, корица маккара, сливочный сыр, сахарная пудра.",
+      "weightText": "120 г",
+      "price": 150,
+      "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": false,
+      "isHit": true,
+      "sortOrder": 9
+    },
+    {
+      "id": "prod_10",
+      "categoryId": "cat_5",
+      "name": "Круассан классический",
+      "description": "Золотистый французский круассан из многослойного воздушного слоеного теста на натуральном вологодском масле.",
+      "ingredients": "Пшеничная мука высшего сорта, вологодское сливочное масло 82.5%, дрожжи, сахарный песок, соль поваренная.",
+      "weightText": "80 г",
+      "price": 110,
+      "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": false,
+      "isHit": false,
+      "sortOrder": 10
+    },
+    {
+      "id": "prod_11",
+      "categoryId": "cat_1",
+      "name": "Торт «Три шоколада»",
+      "description": "Изысканное сочетание трех видов бельгийского шоколада: темного, молочного и белого в виде нежных слоев мусса на тонком бисквите.",
+      "ingredients": "Бельгийский шоколад Callebaut (темный 54%, молочный 33%, белый 28%), сливки натуральные 33%, желатин листовой, какао.",
+      "weightText": "1.1 кг",
+      "price": 1900,
+      "imageUrl": "https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": true,
+      "isHit": true,
+      "sortOrder": 11
+    },
+    {
+      "id": "prod_12",
+      "categoryId": "cat_2",
+      "name": "Капкейки ванильные с малиной",
+      "description": "Пышные ванильные кексы с ярким малиновым джемом внутри, украшенные шапочкой из нежного сырного крема и посыпкой.",
+      "ingredients": "Сливочный сыр Cremette, сахарная пудра, малина свежемороженая, пшеничная мука, деревенское сливочное масло, фермерские яйца.",
+      "weightText": "4 шт.",
+      "price": 520,
+      "imageUrl": "https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": true,
+      "isHit": true,
+      "sortOrder": 12
+    },
+    {
+      "id": "prod_13",
+      "categoryId": "cat_3",
+      "name": "Шоколадный классический Брауни",
+      "description": "Влажный, супершоколадный американский десерт со слегка тягучей текстурой внутри и тонкой хрустящей корочкой.",
+      "ingredients": "Темный бельгийский шоколад Callebaut 54%, масло сладкосливочное 82.5%, грецкие орехи отборные, какао-порошок премиум класса, яйца, сахарный песок.",
+      "weightText": "150 г",
+      "price": 190,
+      "imageUrl": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": false,
+      "isHit": true,
+      "sortOrder": 13
+    },
+    {
+      "id": "prod_14",
+      "categoryId": "cat_3",
+      "name": "Тарт с сезонными ягодами",
+      "description": "Корзинка из хрустящего песочного теста, наполненная нежным заварным кремом Паティсьер и усыпанная россыпью свежих ягод голубики и клубники.",
+      "ingredients": "Сливочное масло, миндальная мука, яйцо куриное, сливки 33%, ванильный сироп, свежая голубика, свежая отборная клубника.",
+      "weightText": "160 г",
+      "price": 280,
+      "imageUrl": "https://images.unsplash.com/photo-1519869325930-281384150729?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": true,
+      "isHit": false,
+      "sortOrder": 14
+    },
+    {
+      "id": "prod_15",
+      "categoryId": "cat_2",
+      "name": "Пирожное «Анна Павлова»",
+      "description": "Легчайшее, воздушное безе с хрустящей корочкой и нежной зефирной текстурой внутри, декорированное легким сливочным кремом и ягодами.",
+      "ingredients": "Яичный белок дегидрированный, сахарная пудра, сок лимона, кукурузный крахмал, свежие ягоды малины и мяты, ванильный маскарпоне крем.",
+      "weightText": "120 г",
+      "price": 260,
+      "imageUrl": "https://images.unsplash.com/photo-1511081692775-0574b1a78ae6?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": false,
+      "isHit": true,
+      "sortOrder": 15
+    },
+    {
+      "id": "prod_16",
+      "categoryId": "cat_5",
+      "name": "Венский Штрудель с яблоком",
+      "description": "Традиционный австрийский пирог из тончайшего вытяжного теста со спелыми яблоками, корицей, изюмом и грецким орехом.",
+      "ingredients": "Яблоки кисло-сладкие, изюм светлый, корица молотая маккара, грецкий орех измельченный, мука пшеничная, сливочное масло, сухари панировочные.",
+      "weightText": "180 г",
+      "price": 180,
+      "imageUrl": "https://images.unsplash.com/photo-1608686207856-001b95cf60ca?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": false,
+      "isHit": false,
+      "sortOrder": 16
+    },
+    {
+      "id": "prod_17",
+      "categoryId": "cat_4",
+      "name": "Раф Лаванда плотный",
+      "description": "Сливочно-кофейный нежный коктейль на основе двойного шот эспрессо и фермерских сливок с добавлением ароматной лаванды.",
+      "ingredients": "Двойной эспрессо арабика Колумбия, натуральные питьевые сливки 11% жирности, натуральные сушеные цветы лаванды французской, тростниковый сахар.",
+      "weightText": "350 мл",
+      "price": 240,
+      "imageUrl": "https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600&auto=format&fit=crop&q=60",
+      "isAvailable": true,
+      "isNew": true,
+      "isHit": true,
+      "sortOrder": 17
+    }
+  ],
+  "users": [
+    {
+      "id": "usr_admin",
+      "fullName": "Марина Конышева",
+      "phone": "+7 (922) 480-12-34",
+      "email": "sarfaroz038@gmail.com",
+      "passwordHash": "admin123",
+      "role": "admin",
+      "createdAt": "2026-01-01T12:00:00Z"
+    },
+    {
+      "id": "usr_customer",
+      "fullName": "Ирина Петрова",
+      "phone": "+7 (999) 111-22-33",
+      "email": "customer@gmail.com",
+      "passwordHash": "customer123",
+      "role": "customer",
+      "createdAt": "2026-05-15T09:30:00Z"
+    },
+    {
+      "id": "usr_1780920929119",
+      "fullName": "Сарфароз",
+      "phone": "89227776524",
+      "email": "sarfarozb7@gmail.com",
+      "passwordHash": "s1a2r3f4",
+      "role": "customer",
+      "createdAt": "2026-06-08T12:15:29.119Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_1001",
+      "userId": "usr_customer",
+      "customerName": "Ирина Петрова",
+      "customerPhone": "+7 (999) 111-22-33",
+      "customerEmail": "customer@gmail.com",
+      "deliveryType": "delivery",
+      "deliveryAddress": "пгт. Игрим, ул. Гагарина, д. 15, кв. 4",
+      "deliveryDate": "2026-06-08T14:00:00Z",
+      "paymentMethod": "cash",
+      "status": "done",
+      "totalAmount": 3320,
+      "comment": "Пожалуйста, сделайте надпись 'С днем рождения!' на торте Наполеон.",
+      "createdAt": "2026-06-08T09:00:00Z",
+      "updatedAt": "2026-06-08T11:00:00Z",
+      "items": [
+        {
+          "id": "item_1",
+          "orderId": "ord_1001",
+          "productId": "prod_2",
+          "productName": "Торт «Наполеон»",
+          "productPrice": 1600,
+          "quantity": 1,
+          "subtotal": 1600
+        },
+        {
+          "id": "item_2",
+          "orderId": "ord_1001",
+          "productId": "prod_3",
+          "productName": "Торт «Медовик»",
+          "productPrice": 1500,
+          "quantity": 1,
+          "subtotal": 1500
+        },
+        {
+          "id": "item_3",
+          "orderId": "ord_1001",
+          "productId": "prod_8",
+          "productName": "Латте карамельный",
+          "productPrice": 210,
+          "quantity": 1,
+          "subtotal": 210
+        }
+      ]
+    },
+    {
+      "id": "ord_1002",
+      "userId": "usr_customer",
+      "customerName": "Ирина Петрова",
+      "customerPhone": "+7 (999) 111-22-33",
+      "customerEmail": "customer@gmail.com",
+      "deliveryType": "pickup",
+      "deliveryAddress": "ул. Кооперативная, 48А",
+      "deliveryDate": "2026-06-08T16:30:00Z",
+      "paymentMethod": "online",
+      "status": "cooking",
+      "totalAmount": 390,
+      "comment": "Заберу сама после обеда.",
+      "createdAt": "2026-06-08T10:15:00Z",
+      "updatedAt": "2026-06-08T10:20:00Z",
+      "items": [
+        {
+          "id": "item_4",
+          "orderId": "ord_1002",
+          "productId": "prod_6",
+          "productName": "Чизкейк Нью-Йорк",
+          "productPrice": 250,
+          "quantity": 1,
+          "subtotal": 250
+        },
+        {
+          "id": "item_5",
+          "orderId": "ord_1002",
+          "productId": "prod_9",
+          "productName": "Синнабон с корицей",
+          "productPrice": 150,
+          "quantity": 1,
+          "subtotal": 150
+        }
+      ]
+    },
+    {
+      "id": "ord_9886",
+      "userId": null,
+      "customerName": "Rob Stark Rob Stark",
+      "customerPhone": "+79201703452",
+      "customerEmail": "",
+      "deliveryType": "delivery",
+      "deliveryAddress": "Транспортная 8",
+      "deliveryDate": "2026-06-08T12:13:47.665Z",
+      "paymentMethod": "card",
+      "status": "new",
+      "totalAmount": 2010,
+      "comment": "Ничего",
+      "createdAt": "2026-06-08T12:13:47.665Z",
+      "updatedAt": "2026-06-08T12:13:47.665Z",
+      "items": [
+        {
+          "id": "item_1780920827665_0",
+          "productId": "prod_4",
+          "productName": "Эклер со сливками",
+          "productPrice": 120,
+          "quantity": 1,
+          "subtotal": 120
+        },
+        {
+          "id": "item_1780920827666_1",
+          "productId": "prod_5",
+          "productName": "Макарон клубника",
+          "productPrice": 90,
+          "quantity": 1,
+          "subtotal": 90
+        },
+        {
+          "id": "item_1780920827666_2",
+          "productId": "prod_1",
+          "productName": "Торт «Черный лес»",
+          "productPrice": 1800,
+          "quantity": 1,
+          "subtotal": 1800
+        }
+      ]
+    },
+    {
+      "id": "ord_2072",
+      "userId": "usr_1780920929119",
+      "customerName": "Сарфароз",
+      "customerPhone": "89227776524",
+      "customerEmail": "",
+      "deliveryType": "delivery",
+      "deliveryAddress": "",
+      "deliveryDate": "2026-06-08T12:16:37.890Z",
+      "paymentMethod": "card",
+      "status": "new",
+      "totalAmount": 1615,
+      "comment": "Без надписи",
+      "createdAt": "2026-06-08T12:16:37.890Z",
+      "updatedAt": "2026-06-08T12:16:37.890Z",
+      "items": [
+        {
+          "id": "item_1780920997890_0",
+          "productId": "prod_11",
+          "productName": "Торт «Три шоколада»",
+          "productPrice": 1900,
+          "quantity": 1,
+          "subtotal": 1900
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev_1",
+      "name": "Елена Зубова",
+      "rating": 5,
+      "text": "Самые лучшие торты в Игриме! 'Наполеон' просто тает во рту, как в детстве у бабушки. Спасибо Марине за прекрасное отношение и качество!",
+      "date": "01.06.2026"
+    },
+    {
+      "id": "rev_2",
+      "name": "Алексей С.",
+      "rating": 5,
+      "text": "Заказывал торт Медовик жене на юбилей. Все гости были в восторге. Тесто мягкое, пропитка отличная, крем умеренно сладкий. Будем брать еще!",
+      "date": "28.05.2026"
+    },
+    {
+      "id": "rev_3",
+      "name": "Татьяна М.",
+      "rating": 5,
+      "text": "Для Игрима это кофейня высочайшего уровня! Классный кофе латте и нереальные свежие эклеры. Каждое утро начинаю у вас!",
+      "date": "05.06.2026"
+    }
+  ],
+  "feedback": []
+}
